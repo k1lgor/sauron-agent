@@ -1,0 +1,18 @@
+# local notes
+BACKLOG.md
+
+# pi runtime / task state
+.pi/
+.omo/
+
+# dependencies
+node_modules/
+
+# logs and OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# local-only secrets, publish helpers, and image-generation scratch
+.local/
+agy-out/

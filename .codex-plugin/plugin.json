@@ -1,0 +1,40 @@
+{
+  "name": "sauron-agent",
+  "version": "0.1.0",
+  "description": "Sauron, the Eye — a multi-harness agent orchestrator persona for pi, omo, and OpenCode v2: always-on doctrine, eleven specialist servants with per-role tool grants, seven invocation skills, a recon guard, an optional Ring ledger, and /sauron controls.",
+  "author": {
+    "name": "Plamen Ivanov",
+    "url": "https://github.com/k1lgor"
+  },
+  "homepage": "https://github.com/k1lgor/sauron-agent",
+  "repository": "https://github.com/k1lgor/sauron-agent",
+  "license": "MIT",
+  "keywords": [
+    "sauron",
+    "orchestrator",
+    "multi-agent",
+    "subagents",
+    "skills",
+    "codex",
+    "codex-plugin"
+  ],
+  "skills": "./skills/",
+  "hooks": "./codex/hooks/hooks.json",
+  "interface": {
+    "displayName": "Sauron, the Eye",
+    "shortDescription": "Standing orchestrator persona with eleven servants, seven skills, and a recon guard",
+    "longDescription": "Sauron, the Eye is a standing orchestrator persona for Codex. It injects an always-on orchestration doctrine at session start, ships eleven specialist servant roles, seven invocation skills, and an opt-in recon guard that makes direct reading dispatch a servant first.",
+    "developerName": "Plamen Ivanov",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/k1lgor/sauron-agent",
+    "defaultPrompt": [
+      "Summon the Nine and audit this repository",
+      "Forge a Ring for the next change",
+      "Check what the Eye sees in this project"
+    ]
+  }
+}

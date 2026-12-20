@@ -1,0 +1,104 @@
+{
+  "name": "sauron-agent",
+  "version": "0.1.0",
+  "description": "Sauron, the Eye — a multi-harness agent orchestrator persona for pi, omo, OpenCode v2, and Codex CLI: always-on doctrine, eleven specialist servants with per-role tool grants, seven invocation skills, a recon guard, an optional Ring ledger, and harness controls.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Plamen Ivanov",
+  "homepage": "https://github.com/k1lgor/sauron-agent#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/k1lgor/sauron-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/k1lgor/sauron-agent/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "pi-extension",
+    "extension",
+    "sauron",
+    "orchestrator",
+    "orchestration",
+    "multi-agent",
+    "subagents",
+    "agents",
+    "skills",
+    "persona",
+    "system-prompt",
+    "delegation",
+    "recon-guard",
+    "ai",
+    "llm",
+    "coding-agent",
+    "omo",
+    "omo-ai",
+    "oh-my-openagent",
+    "senpi",
+    "opencode",
+    "opencode-plugin",
+    "opencode-v2",
+    "codex",
+    "codex-cli",
+    "codex-plugin"
+  ],
+  "files": [
+    "extensions/",
+    "opencode/",
+    "core/",
+    "agents/",
+    "skills/",
+    "docs/",
+    "CHANGELOG.md",
+    "README.md",
+    "LICENSE",
+    ".codex-plugin/",
+    ".agents/",
+    "codex/",
+    "bin/"
+  ],
+  "scripts": {
+    "test": "bun test/smoke.ts && bun test/opencode.ts && bun test/codex.ts && bun test/release.ts",
+    "test:pi": "bun test/smoke.ts",
+    "test:opencode": "bun test/opencode.ts",
+    "test:codex": "bun test/codex.ts",
+    "build:codex": "node scripts/build-codex-agents.mjs",
+    "typecheck": "tsc --noEmit",
+    "pack:dry-run": "npm pack --dry-run",
+    "prepublishOnly": "node scripts/build-codex-agents.mjs --check",
+    "test:release": "bun test/release.ts"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/sauron.ts"
+    ],
+    "skills": [
+      "./skills"
+    ],
+    "subagents": {
+      "agents": [
+        "./agents"
+      ]
+    }
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.6.6"
+  },
+  "exports": {
+    ".": "./opencode/index.ts",
+    "./server": "./opencode/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "bin": {
+    "sauron-agent": "bin/sauron-agent.mjs"
+  }
+}

@@ -8,6 +8,7 @@
   <a href="https://www.npmjs.com/package/sauron-agent"><img alt="npm version" src="https://img.shields.io/npm/v/sauron-agent.svg"></a>
   <a href="https://github.com/k1lgor/sauron-agent/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/k1lgor/sauron-agent/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
+  <a href="https://skills.sh/k1lgor/sauron-agent"><img alt="skills.sh" src="https://skills.sh/b/k1lgor/sauron-agent"></a>
 </p>
 
 **Sauron, the Eye** — a standing orchestrator persona for pi, omo, OpenCode v2, and Codex CLI.

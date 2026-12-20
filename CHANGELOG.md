@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-20
+
+### Added
+
+- `pi.image` gallery preview pointing at the hero banner.
+- skills.sh badge in the README.
+
 ## [0.1.1] - 2026-12-20
 
 ### Added
@@ -42,6 +49,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - GitHub Actions CI (pull requests and `main`) and publish pipeline (npm publish with provenance
   and GitHub release on `v*` tags).
 
-[Unreleased]: https://github.com/k1lgor/sauron-agent/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/k1lgor/sauron-agent/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/k1lgor/sauron-agent/releases/tag/v0.1.2
 [0.1.1]: https://github.com/k1lgor/sauron-agent/releases/tag/v0.1.1
 [0.1.0]: https://github.com/k1lgor/sauron-agent/releases/tag/v0.1.0

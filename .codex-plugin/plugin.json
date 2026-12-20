@@ -1,6 +1,6 @@
 {
   "name": "sauron-agent",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Sauron, the Eye — a multi-harness agent orchestrator persona for pi, omo, and OpenCode v2: always-on doctrine, eleven specialist servants with per-role tool grants, seven invocation skills, a recon guard, an optional Ring ledger, and /sauron controls.",
   "author": {
     "name": "Plamen Ivanov",

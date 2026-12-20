@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-20
+
+### Added
+
+- Project logo (`docs/assets/logo.png`) and hero banner (`docs/assets/hero.webp`), wired into the
+  README with npm, CI, and license badges.
+- Idempotent npm publish guard: the Publish workflow skips `npm publish` when the version is
+  already live on npm.
+
+### Changed
+
+- Publish workflow uses npm Trusted Publishing (OIDC) instead of a stored `NPM_TOKEN`.
+- Removed `docs/release.md`.
+
 ## [0.1.0] - 2026-12-20
 
 ### Added
@@ -28,5 +42,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - GitHub Actions CI (pull requests and `main`) and publish pipeline (npm publish with provenance
   and GitHub release on `v*` tags).
 
-[Unreleased]: https://github.com/k1lgor/sauron-agent/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/k1lgor/sauron-agent/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/k1lgor/sauron-agent/releases/tag/v0.1.1
 [0.1.0]: https://github.com/k1lgor/sauron-agent/releases/tag/v0.1.0
